@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Blocker: Config</title>
+    <link rel="stylesheet" href="./config.css" />
+  </head>
+  <body>
+    <main class="config">
+      <section class="config-section">
+        <h1 class="title">Blocked Websites</h1>
+        <div class="add-wrapper">
+          <div class="form-control">
+            <input
+              class="input input-alt"
+              placeholder="https://badsite.com"
+              required=""
+              type="text"
+							id="siteInput"
+            />
+            <span class="input-border input-border-alt"></span>
+          </div>
+          <button id="addBtn" class="btn">+</button>
+        </div>
+				<div id="list"></div>
+      </section>
+    </main>
+
+		<script src="config.js"></script>
+  </body>
+</html>
